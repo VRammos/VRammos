@@ -41,4 +41,4 @@
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | [![Dockside](https://img.shields.io/badge/Dockside-EA580C?style=flat-square&logo=github&logoColor=white)](https://github.com/VRammos/DockSide) | `Kotlin` `Android Views` | Native overlay and quick-control panel built for handheld gaming consoles. |
-| [![RomVault](https://img.shields.io/badge/RomVault-F97316?style=flat-square&logo=github&logoColor=white)](https://github.com/VRammos) | `Kotlin` `Ktor` `HTTP/mDNS` | Local ROM server and Android client for high-speed wireless transfers and library management. |
+| [![RomVault](https://img.shields.io/badge/RomVault-F97316?style=flat-square&logo=github&logoColor=white)](https://github.com/VRammos/RomVault) | `Kotlin` `Ktor` `HTTP/mDNS` | Local ROM server and Android client for high-speed wireless transfers and library management. |
