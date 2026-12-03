@@ -1,6 +1,6 @@
 ### Hey! I'm Vinicius Ramos 👋
 
-- 🔭 I know basic C and currently I am learning Python through the Alura Course of "Python for Data Science";
+- 🔭 Learning new tecniques everyday, I love to try and search about everything
 - 🤔 I’m looking for help with any material for new techniques;
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: My mechanical engineering classes got me hooked on programming
