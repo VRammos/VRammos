@@ -1,35 +1,31 @@
-### Hey! I'm Vinicius Ramos 👋
-
-Exploring the intersection of **Cybersecurity**, **Offensive Security**, and **Native Android Development**.
-
-- 🛡️ **CyberSec:** Studying offensive security, penetration testing, network analysis, and reverse engineering.
-- 📱 **Android Dev:** Building native Kotlin utilities and system overlays for handheld gaming consoles — such as **Dockside** and **RomVault** ([check my repositories](https://github.com/VRammos?tab=repositories)).
-- 🤖 **Next up:** Diving into **AI Red Teaming** and **LLM Security** testing.
-- ⚡ **Fun fact:** My mechanical engineering classes were what originally got me hooked on programming.
-
----
-
-### Tech Stack & Focus
-
 <div align="center">
 
-![Kotlin](https://img.shields.io/badge/Kotlin-282a36?style=for-the-badge&logo=kotlin&logoColor=bd93f9)
-![Android](https://img.shields.io/badge/Android-282a36?style=for-the-badge&logo=android&logoColor=50fa7b)
-![Python](https://img.shields.io/badge/Python-282a36?style=for-the-badge&logo=python&logoColor=f1fa8c)
-![C](https://img.shields.io/badge/C-282a36?style=for-the-badge&logo=c&logoColor=8be9fd)
-![Linux](https://img.shields.io/badge/Linux-282a36?style=for-the-badge&logo=linux&logoColor=ffb86c)
-![SQL](https://img.shields.io/badge/SQL-282a36?style=for-the-badge&logo=postgresql&logoColor=ff79c6)
-![CyberSec](https://img.shields.io/badge/CyberSec_%26_Pentest-282a36?style=for-the-badge&logo=kalilinux&logoColor=8be9fd)
+```text
+┌─────────────────────────────────────────────────────────────┐
+│  vrammos@github:~$ whoami                                   │
+│  Vinicius Ramos — Cybersecurity & Native Android Developer  │
+└─────────────────────────────────────────────────────────────┘
+```
+
+[![GitHub](https://img.shields.io/badge/GitHub-VRammos-181717?style=flat-square&logo=github)](https://github.com/VRammos)
+[![Focus](https://img.shields.io/badge/Focus-CyberSec_%7C_Pentest_%7C_Android-0d1117?style=flat-square&logo=kalilinux&logoColor=58a6ff)](#)
 
 </div>
 
 ---
 
-### GitHub Stats
+### `$ cat about.md`
 
-<div align="center">
-  <a href="https://github.com/VRammos">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VRammos&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VRammos&layout=compact&langs_count=7&theme=dracula" />
-  </a>
-</div>
+- 🛡️ **Offensive Security:** Studying penetration testing, network reconnaissance, binary analysis, and reverse engineering.
+- 📱 **Android Engineering:** Building native Kotlin utilities and hardware overlays — creator of **Dockside** and **RomVault**.
+- 🤖 **Next Target:** Exploring **AI Red Teaming** and **LLM Security** testing.
+- ⚡ **Origin:** Hooked on programming after mechanical engineering classes.
+
+---
+
+### `$ ls ./stack`  ![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=flat-square&logo=kotlin&logoColor=a371f7) ![Android](https://img.shields.io/badge/Android-0d1117?style=flat-square&logo=android&logoColor=3fb950) ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=f2cc60) ![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=58a6ff) ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=f0883e) ![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=ff7b72)  ---  ### `$ ls ./pinned-projects`
+
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[Dockside](https://github.com/VRammos)** | `Kotlin` `Android Views` | Native overlay and quick-control panel built for handheld gaming consoles. |
+| **[RomVault](https://github.com/VRammos)** | `Kotlin` `Ktor` `HTTP/mDNS` | Local ROM server and Android client for high-speed wireless transfers and library management. |
